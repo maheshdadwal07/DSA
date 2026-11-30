@@ -26,6 +26,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/maheshdadwal07/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/maheshdadwal07/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/maheshdadwal07/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0977-squares-of-a-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [0047-permutations-ii](https://github.com/maheshdadwal07/DSA/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/maheshdadwal07/DSA/tree/master/0148-sort-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Linked List
 |  |
 | ------- |
@@ -75,6 +77,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/maheshdadwal07/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/maheshdadwal07/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/maheshdadwal07/DSA/tree/master/0234-palindrome-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
