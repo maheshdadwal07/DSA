@@ -18,6 +18,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/maheshdadwal07/DSA/tree/master/0015-3sum) |
 | [0037-sudoku-solver](https://github.com/maheshdadwal07/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/maheshdadwal07/DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/maheshdadwal07/DSA/tree/master/0046-permutations) |
@@ -49,6 +50,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/maheshdadwal07/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/maheshdadwal07/DSA/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/maheshdadwal07/DSA/tree/master/0148-sort-list) |
@@ -70,6 +72,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/maheshdadwal07/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/maheshdadwal07/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/maheshdadwal07/DSA/tree/master/0141-linked-list-cycle) |
