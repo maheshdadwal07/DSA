@@ -28,6 +28,7 @@
 | [0200-number-of-islands](https://github.com/maheshdadwal07/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/maheshdadwal07/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/maheshdadwal07/DSA/tree/master/0283-move-zeroes) |
+| [0542-01-matrix](https://github.com/maheshdadwal07/DSA/tree/master/0542-01-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/maheshdadwal07/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/maheshdadwal07/DSA/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -44,6 +45,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/maheshdadwal07/DSA/tree/master/0037-sudoku-solver) |
 | [0200-number-of-islands](https://github.com/maheshdadwal07/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/maheshdadwal07/DSA/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/maheshdadwal07/DSA/tree/master/0994-rotting-oranges) |
 ## Dancing Links
 |  |
@@ -168,6 +170,7 @@
 | [0207-course-schedule](https://github.com/maheshdadwal07/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/maheshdadwal07/DSA/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/maheshdadwal07/DSA/tree/master/0404-sum-of-left-leaves) |
+| [0542-01-matrix](https://github.com/maheshdadwal07/DSA/tree/master/0542-01-matrix) |
 | [0684-redundant-connection](https://github.com/maheshdadwal07/DSA/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/maheshdadwal07/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/maheshdadwal07/DSA/tree/master/0743-network-delay-time) |
@@ -246,5 +249,6 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/maheshdadwal07/DSA/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/maheshdadwal07/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
